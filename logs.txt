@@ -1,0 +1,15 @@
+[LOW] File Created: New folder | Time: 2026-03-20T22:16:14.284012400 | User: SHRUTI | System IP: 192.168.1.7
+[MEDIUM] File Deleted: New folder | Time: 2026-03-20T22:33:59.848209200 | User: SHRUTI | System IP: 192.168.1.7
+[MEDIUM] File Deleted: record | Time: 2026-03-20T22:34:52.319732300 | User: SHRUTI | System IP: 192.168.1.7
+[LOW] File Created: New Text Document.txt | Time: 2026-03-20T22:35:52.360843600 | User: SHRUTI | System IP: 192.168.1.7
+[MEDIUM] File Deleted: New Text Document.txt | Time: 2026-03-20T22:36:10.384369 | User: SHRUTI | System IP: 192.168.1.7
+[LOW] File Created: dnkj.txt | Time: 2026-03-20T22:36:13.718626400 | User: SHRUTI | System IP: 192.168.1.7
+[HIGH] File TAMPERED: dnkj.txt | Time: 2026-03-20T22:36:23.975658700 | User: SHRUTI | System IP: 192.168.1.7
+[CRITICAL] File restored: dnkj.txt | Time: 2026-03-20T22:36:27.700130800 | User: SHRUTI | System IP: 192.168.1.7
+[HIGH] File TAMPERED: dnkj.txt | Time: 2026-03-20T22:36:28.709407300 | User: SHRUTI | System IP: 192.168.1.7
+[CRITICAL] File restored: dnkj.txt | Time: 2026-03-20T22:36:29.976229900 | User: SHRUTI | System IP: 192.168.1.7
+[MEDIUM] File Deleted: dnkj.txt | Time: 2026-03-20T22:36:32.371853900 | User: SHRUTI | System IP: 192.168.1.7
+[LOW] File Created: dnkj.txt | Time: 2026-03-20T22:36:34.104422800 | User: SHRUTI | System IP: 192.168.1.7
+[CRITICAL] Suspicious activity detected! | Time: 2026-03-20T22:36:38.583406600 | User: SHRUTI | System IP: 192.168.1.7
+[MEDIUM] File Deleted: dnkj.txt | Time: 2026-03-20T22:36:40.092110500 | User: SHRUTI | System IP: 192.168.1.7
+[MEDIUM] File Deleted: dnkj.txt | Time: 2026-03-20T22:36:44.369343600 | User: SHRUTI | System IP: 192.168.1.7
